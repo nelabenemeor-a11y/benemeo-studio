@@ -173,7 +173,7 @@ p { margin: 0 0 1em; }
 .section--navy .section-lead { color: rgba(255,255,255,.78); }
 
 /* ---------- Demostración (scroll pegado en computadora) ---------- */
-.demo { position: relative; background: var(--navy); color: var(--white); height: 250vh; }
+.demo { position: relative; background: var(--navy); color: var(--white); height: 200vh; }
 /* Línea sutil entre la portada y la demostración (las dos son azules) */
 .demo::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; z-index: 1; background: linear-gradient(90deg, transparent, rgba(157,184,245,.35) 25%, rgba(157,184,245,.35) 75%, transparent); }
 .demo__sticky { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; align-items: center; padding-top: 64px; overflow: clip; }

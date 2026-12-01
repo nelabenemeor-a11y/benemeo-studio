@@ -5,8 +5,8 @@
 .pk-grid.has-open { align-items: start; }
 .pk__face { flex: 1; display: flex; flex-direction: column; }
 .pk__face .pk__more { margin-top: auto; align-self: flex-start; }
-.pk { --pk-bg: #dce7ff; --pk-acc: #2563EB; --pk-soft: rgba(255,255,255,.55); color: #0B1B3A; background: var(--pk-bg); border: 0; border-radius: 26px; padding: 1.6rem 1.5rem 1.5rem; gap: 1.1rem; }
-.pk--crece { --pk-bg: #e7defd; --pk-acc: #6d4ed8; }
+.pk { --pk-bg: #dce7ff; --pk-acc: #1d4ed8; --pk-soft: rgba(255,255,255,.55); color: #0B1B3A; background: var(--pk-bg); border: 0; border-radius: 26px; padding: 1.6rem 1.5rem 1.5rem; gap: 1.1rem; }
+.pk--crece { --pk-bg: #e7defd; --pk-acc: #5b3cc4; }
 .pk--ultra { --pk-bg: #d6f1e8; --pk-acc: #0f766e; }
 .pk:hover { background: var(--pk-bg); border-color: transparent; box-shadow: 0 24px 50px -24px rgba(0,0,0,.6); }
 .pk .plan__tag { left: 1.5rem; background: var(--pk-acc); }

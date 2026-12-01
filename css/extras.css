@@ -225,3 +225,6 @@ html.rm .soc__f { transition: none; }
 /* Enlaces a guías y páginas por tipo de negocio (2026-12-01) */
 .more-links { margin-top: 1.8rem; color: var(--muted); max-width: 46em; }
 .more-links a { font-weight: 600; }
+/* Enlace a la página Sobre mí (2026-12-01) */
+.bio__more { text-align: center; margin: 0; }
+.bio__more a { font-weight: 600; }

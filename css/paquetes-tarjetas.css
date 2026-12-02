@@ -101,4 +101,6 @@ html.rm .pk__face, html.rm .pk__detail { transition: none; }
   .mt__grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .mt__body, .mt__btn span { transition: none; } }
-html.rm .mt__body, html.rm .mt__btn span { transition: none; }
+html.rm .mt__body, html.rm .mt__btn span { transition: none; }/* Tarjetas sin "Qué incluye": todo en el frente, una sola vez (2026-12-01) */
+.pk__pills--list { grid-template-columns: 1fr !important; }
+.pk__face .pk__meta { margin: auto 0 1.1rem; padding-top: .2rem; }

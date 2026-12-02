@@ -228,3 +228,5 @@ html.rm .soc__f { transition: none; }
 /* Enlace a la página Sobre mí (2026-12-01) */
 .bio__more { text-align: center; margin: 0; }
 .bio__more a { font-weight: 600; }
+/* Portada: frase "Primero ves tu web gratis. Pagas solo si te gusta." (2026-12-01) */
+.lead--strong { margin-top: -.4rem; color: var(--white); }

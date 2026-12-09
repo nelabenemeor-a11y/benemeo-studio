@@ -230,3 +230,5 @@ html.rm .soc__f { transition: none; }
 .bio__more a { font-weight: 600; }
 /* Portada: frase "Primero ves tu web gratis. Pagas solo si te gusta." (2026-12-01) */
 .lead--strong { margin-top: -.4rem; color: var(--white); }
+/* Portada: línea "toda Latinoamérica" bajo los botones (2026-12-09) */
+.hero__nota { font-size: var(--fs-small); color: rgba(255,255,255,.78); margin: 0; text-wrap: balance; }

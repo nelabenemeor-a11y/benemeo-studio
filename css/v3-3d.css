@@ -1,0 +1,56 @@
+/* Benemeo Studio — tarjetas con inclinación 3D (v3). Va después de v2.css.
+   Todo cuelga de .t3-on, que solo pone js/v3-3d.js en la tarjeta bajo el mouse:
+   sin JS, en táctil o con movimiento reducido (media o html.rm) no cambia nada.
+   En reposo la tarjeta no lleva .t3-on, así que su transform es el de siempre (none). */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+
+  /* La tarjeta gira hacia el puntero. El giro lo suaviza el JS cuadro a cuadro: por eso transform no lleva transición. */
+  html:not(.rm) #ejemplos .ex.t3-on {
+    transform: perspective(1100px) rotateX(calc(var(--t3-rx, 0) * 1deg)) rotateY(calc(var(--t3-ry, 0) * 1deg));
+    transition: box-shadow var(--t), border-color var(--t), opacity .4s ease;
+  }
+  /* Paquetes: conserva la subida de 6 px que ya tenía .plan:hover */
+  html:not(.rm) #paquetes .pk.t3-on:not(.is-open):not(.pk-grow) {
+    transform: perspective(1100px) translate3d(0, calc(var(--t3-k, 0) * -6px), 0) rotateX(calc(var(--t3-rx, 0) * 1deg)) rotateY(calc(var(--t3-ry, 0) * 1deg));
+    transition: box-shadow var(--t), border-color var(--t), opacity .4s ease;
+  }
+
+  /* Profundidad: cada capa se corre lo que se correría si flotara --t3-z px sobre la tarjeta (z · sen del giro).
+     No se usa preserve-3d ni translateZ real: .pk lleva backdrop-filter (lo aplana) y en .ex taparía el enlace que cubre toda la tarjeta. */
+  html:not(.rm) #ejemplos .ex.t3-on .ex__vid { --t3-z: 46; }
+  html:not(.rm) #ejemplos .ex.t3-on .ex__tag { --t3-z: 28; }
+  html:not(.rm) #paquetes .pk.t3-on:not(.is-open):not(.pk-grow) .pk__price { --t3-z: 40; }
+  html:not(.rm) #paquetes .pk.t3-on:not(.is-open):not(.pk-grow) .pk__ico { --t3-z: 26; }
+  html:not(.rm) #paquetes .pk.t3-on:not(.is-open):not(.pk-grow) .plan__tag { --t3-z: 54; }
+  html:not(.rm) #ejemplos .ex.t3-on .ex__tag,
+  html:not(.rm) #paquetes .pk.t3-on:not(.is-open):not(.pk-grow) .pk__price,
+  html:not(.rm) #paquetes .pk.t3-on:not(.is-open):not(.pk-grow) .pk__ico,
+  html:not(.rm) #paquetes .pk.t3-on:not(.is-open):not(.pk-grow) .plan__tag {
+    transform: translate(calc(var(--t3-ry, 0) * var(--t3-z) * .0175px), calc(var(--t3-rx, 0) * var(--t3-z) * -.0175px));
+  }
+  /* El marco del video conserva su subida de 2 px de .ex:hover */
+  html:not(.rm) #ejemplos .ex.t3-on .ex__vid {
+    transform: translate(calc(var(--t3-ry, 0) * var(--t3-z) * .0175px), calc(var(--t3-rx, 0) * var(--t3-z) * -.0175px + var(--t3-k, 0) * -2px));
+    transition: none;
+  }
+
+  /* Brillo. Ejemplos: luz blanca bajo el texto y reflejo sobre el video, los dos siguen al puntero */
+  html:not(.rm) #ejemplos .ex.t3-on::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+    opacity: var(--t3-k, 0);
+    background: radial-gradient(60% 55% at var(--t3-gx, 50%) var(--t3-gy, 50%), rgba(255, 255, 255, .75), transparent 70%);
+  }
+  html:not(.rm) #ejemplos .ex.t3-on .ex__vid::after {
+    content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
+    opacity: var(--t3-k, 0);
+    background: radial-gradient(70% 90% at var(--t3-gx, 50%) calc(var(--t3-gy, 50%) * 2), rgba(255, 255, 255, .2), transparent 65%);
+  }
+  /* Paquetes: franja de reflejo que cruza al revés del puntero (el foco de color de v2 sigue en ::after) */
+  html:not(.rm) #paquetes .pk.t3-on:not(.is-open):not(.pk-grow)::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    opacity: var(--t3-k, 0);
+    background: linear-gradient(115deg, transparent 38%, rgba(255, 255, 255, .1) 50%, transparent 62%) no-repeat;
+    background-size: 200% 100%;
+    background-position: var(--t3-gx, 50%) 0;
+  }
+}

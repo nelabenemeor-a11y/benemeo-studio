@@ -34,6 +34,10 @@
     var solid = function () { header.classList.toggle('v2-solid', window.scrollY > 24 || !!$('.nav.open')); };
     window.addEventListener('scroll', solid, { passive: true });
     var mb = $('.menu-btn'); if (mb) mb.addEventListener('click', function () { setTimeout(solid, 0); });
+    /* Menú del celular: se cierra al tocar fuera (el botón lo maneja main.js) */
+    if (mb) d.addEventListener('click', function (e) {
+      if ($('.nav.open') && e.target.closest && !e.target.closest('.site-header')) mb.click();
+    });
     solid();
   }
 
@@ -48,11 +52,15 @@
     extra.forEach(function (el, i) { el.classList.add('v2-hero-in'); el.style.setProperty('--d', (i === 0 ? 0 : 0.25 + i * 0.07) + 's'); });
     requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add('v2-go'); }); });
   }
+  /* La portada ya está preparada: se suelta la espera del primer pintado (css/v2.css) */
+  root.classList.add('v2-ready');
 
   /* ---------- Apariciones al bajar (una sola vez) ---------- */
   if ('IntersectionObserver' in window && !reduce) {
     var targets = [];
     $$('main > section:not(.hero)').forEach(function (sec) {
+      /* Sobre mí no entra aquí: ella quiere esa sección completa y visible desde el inicio */
+      if (sec.classList.contains('bio')) return;
       $$('.eyebrow, h2, .section-lead, .ex, .pk, .mt, .faq, .form, .contact__alt, .more-links', sec).forEach(function (el) { targets.push(el); });
     });
     var io = new IntersectionObserver(function (entries) {
@@ -69,6 +77,23 @@
       if (el.getBoundingClientRect().top < window.innerHeight) return;
       el.classList.add('v2-r'); io.observe(el);
     });
+  }
+
+  /* ---------- Ejemplos: el video de la tarjeta crece hasta ser la portada del ejemplo ----------
+     Transición entre páginas del navegador (css/ejemplos.css nombra la portada de destino con el mismo nombre).
+     Donde no existe, el enlace abre como siempre. */
+  if (!reduce && 'CSSViewTransitionRule' in window) {
+    var vids = $$('#ejemplos .ex .ex__vid');
+    var sinNombre = function () { vids.forEach(function (v) { v.style.viewTransitionName = ''; }); };
+    $$('#ejemplos .ex').forEach(function (card) {
+      card.addEventListener('click', function (e) {
+        var a = e.target.closest ? e.target.closest('a[href^="ejemplos/"]') : null, v = $('.ex__vid', card);
+        if (!a || !v || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || root.classList.contains('rm')) return;
+        sinNombre(); v.style.viewTransitionName = 'ej-portada';
+      });
+    });
+    /* Al volver atrás, cuando termina la transición de regreso, no queda ningún nombre puesto */
+    window.addEventListener('pageshow', function (e) { if (e.persisted) setTimeout(sinNombre, 1200); });
   }
 
   /* ---------- Paquetes: foco de luz que sigue al puntero ---------- */

@@ -8,7 +8,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="author" content="Marianela Benemeo">
   <link rel="canonical" href="https://benemeo.com/">
-  <meta name="theme-color" content="#0B1B3A">
+  <meta name="theme-color" content="#07122a">
   <link rel="icon" href="assets/favicon-v2.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/logo-512-v2.png">
 
@@ -31,11 +31,13 @@
   <script type="speculationrules">{"prerender":[{"where":{"href_matches":"/ejemplos/*"},"eagerness":"moderate"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/ejemplos/*"}}]},"eagerness":"moderate"}]}</script>
   <link rel="preconnect" href="https://gc.zgo.at" crossorigin>
   <link rel="stylesheet" href="css/styles.css?v=20261130">
-  <link rel="stylesheet" href="css/extras.css?v=20261209">
+  <link rel="stylesheet" href="css/extras.css?v=20261215a">
   <link rel="stylesheet" href="css/telefono-vivo.css">
   <link rel="stylesheet" href="css/paquetes-tarjetas.css?v=20261201b">
   <link rel="preload" href="assets/fuentes/geist-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/v2.css?v=20261213e">
+  <link rel="preload" href="assets/fuentes/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/v2.css?v=20261215c">
+  <link rel="stylesheet" href="css/v3-3d.css?v=20261213a">
 
   <script type="application/ld+json">
 {
@@ -159,7 +161,7 @@
       "itemOffered": {
        "@type": "Service",
        "name": "Página web, paquete Despega",
-       "description": "Web de una página con hasta 5 secciones, diseño propio, versión para celular, preparada para Google, botón y código QR a WhatsApp, mantenimiento el primer año y 1 ronda de cambios. Lista en 7 días hábiles."
+       "description": "Web de una página con hasta 5 secciones, diseño propio, versión para celular, preparada para Google, botón y código QR a WhatsApp, dirección .com y web en internet el primer año y 1 ronda de cambios. Lista en 7 días hábiles."
       }
      },
      {
@@ -248,18 +250,10 @@
     },
     {
      "@type": "Question",
-     "name": "¿Cuánto cuesta una página web en Costa Rica?",
+     "name": "¿Cuánto cuesta y qué incluye?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Conmigo, desde USD 235, en un solo pago. Despega cuesta USD 235; Crece, USD 460, y Ultra Plus, desde USD 770. El primer año de mantenimiento va incluido y desde el segundo año el plan Web en línea cuesta USD 120 al año."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuánto cuesta crear una página web y qué incluye?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Tres paquetes: Despega, USD 235; Crece, USD 460, y Ultra Plus, desde USD 770. Despega es una web de una página. Crece, el que te recomiendo, trae textos para vender, preguntas frecuentes, galería y formulario. Ultra Plus tiene portada con video y herramientas como las de mis ejemplos. Todos incluyen diseño propio, versión para celular, botón a WhatsApp y mantenimiento el primer año."
+      "text": "Tres paquetes, en un solo pago: Despega, USD 235; Crece, USD 460, y Ultra Plus, desde USD 770. Despega es una web de una página. Crece, el que te recomiendo, trae textos para vender, preguntas frecuentes, galería y formulario. Ultra Plus tiene portada con video y herramientas como las de mis ejemplos. Todos incluyen diseño propio, versión para celular, botón a WhatsApp y mantenimiento el primer año."
      }
     },
     {
@@ -296,10 +290,26 @@
     },
     {
      "@type": "Question",
+     "name": "¿Y si no tengo logo ni fotos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Empezamos con lo que tengas. Si no tienes logo, en Crece y Ultra Plus te preparo 3 propuestas para que elijas; en Despega pongo el nombre de tu negocio con una letra bonita. Y si no tienes fotos, te digo cuáles tomar con tu celular o usamos fotos de referencia mientras tanto."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "¿El dominio .com está incluido?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Sí. El primer año, tu dirección .com (por ejemplo, tunegocio.com) y tu web en internet van incluidas en el paquete. Desde el segundo año quedan dentro del plan Web en línea, USD 120 al año."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La web y el .com son míos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Tu .com es tuyo: el primer año va incluido y, si un día quieres llevártelo, te lo entrego."
      }
     },
     {
@@ -449,7 +459,7 @@
             </div>
             <span class="phone-shadow"></span>
           </div>
-          <p class="caption tv__cap" aria-live="polite">Ejemplo · Esencia Estética &amp; Spa · <a href="ejemplos/spa.html">Ver ejemplo completo</a></p>
+          <p class="caption tv__cap" aria-live="polite">Ejemplo del paquete Ultra Plus · Esencia Estética &amp; Spa · <a href="ejemplos/spa.html">Ver ejemplo completo</a></p>
           <p class="caption tv__end" hidden>Así te llega el cliente: con el servicio, el día y la hora ya elegidos. ¿Lo quieres para tu negocio? <a href="#propuesta">Pide tu propuesta gratis →</a></p>
         </div>
       </div>
@@ -472,7 +482,7 @@
             </div>
             <span class="ex__tag">Ejemplo 1 · Ultra Plus</span>
             <h3>Esencia Estética &amp; Spa</h3><p class="ex__kind">Estética y spa</p>
-            <p>Recomendador de servicios, antes y después, asistente de preguntas y agenda con horas libres.</p>
+            <p>Tu clienta descubre qué servicio le conviene, ve resultados y reserva su hora sola.</p>
             <p class="ex__vers"><span>Verlo en:</span> <a href="ejemplos/spa-despega.html">Despega</a> <a href="ejemplos/spa-crece.html">Crece</a> <a class="ex__link" href="ejemplos/spa.html">Ultra Plus</a></p>
           </article>
           <article class="ex ex--cake">
@@ -484,7 +494,7 @@
             </div>
             <span class="ex__tag">Ejemplo 2 · Ultra Plus</span>
             <h3>Dulce Encanto</h3><p class="ex__kind">Pastelería</p>
-            <p>Arma tu queque en vivo, mesa de dulces, calculadora de invitados y calendario de entregas.</p>
+            <p>Tu cliente arma su pastel, calcula para cuántos invitados y aparta la fecha de entrega.</p>
             <p class="ex__vers"><span>Verlo en:</span> <a href="ejemplos/pasteleria-despega.html">Despega</a> <a href="ejemplos/pasteleria-crece.html">Crece</a> <a class="ex__link" href="ejemplos/pasteleria.html">Ultra Plus</a></p>
           </article>
           <article class="ex ex--dent">
@@ -496,7 +506,7 @@
             </div>
             <span class="ex__tag">Ejemplo 3 · Ultra Plus</span>
             <h3>Lumina Clínica Dental</h3><p class="ex__kind">Clínica dental</p>
-            <p>Mapa interactivo de dolor, simulador de blanqueamiento, modo sin miedo y agenda.</p>
+            <p>Tu paciente señala dónde le duele, ve cómo quedaría su sonrisa y pide cita sin miedo.</p>
             <p class="ex__vers"><span>Verlo en:</span> <a href="ejemplos/dental-despega.html">Despega</a> <a href="ejemplos/dental-crece.html">Crece</a> <a class="ex__link" href="ejemplos/dental.html">Ultra Plus</a></p>
           </article>
         </div>
@@ -511,17 +521,17 @@
         <h2 id="h-paquetes">Empieza simple. <em>Crece</em> cuando lo necesites.</h2>
         <div class="plans pk-grid">
           <article class="plan pk pk--despega" data-price="&lt;span&gt;USD&lt;/span&gt; 235">
-            <div class="pk__head"><span class="pk__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></span><h3>Despega</h3><span class="pk__price">USD 235</span></div>
+            <div class="pk__head"><span class="pk__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></span><h3>Despega</h3><span class="pk__price"><span class="pk__cur">USD</span> 235</span></div>
             <div class="pk__face">
               <p class="pk__t">Tu primera web, sin enredos.</p>
-              <ul class="pk__pills pk__pills--list"><li>Web de una página, hasta 5 secciones</li><li>Lista para el celular y para Google</li><li>Botón y QR a tu WhatsApp</li><li>Mantenimiento el 1.er año</li><li>1 ronda de cambios</li></ul>
+              <ul class="pk__pills pk__pills--list"><li>Web de una página, hasta 5 secciones</li><li>Lista para el celular y para Google</li><li>Botón y QR a tu WhatsApp</li><li>Tu dirección .com y tu web en internet el 1.er año</li><li>1 ronda de cambios</li></ul>
               <p class="pk__meta"><span class="pk__time"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lista en 7 días hábiles</span></p>
             </div>
             <a class="btn pk__cta" href="#propuesta" data-plan="Despega">Quiero Despega</a>
           </article>
           <article class="plan pk pk--crece" data-price="&lt;span&gt;USD&lt;/span&gt; 460">
             <span class="plan__tag">Recomendado</span>
-            <div class="pk__head"><span class="pk__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><h3>Crece</h3><span class="pk__price">USD 460</span></div>
+            <div class="pk__head"><span class="pk__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><h3>Crece</h3><span class="pk__price"><span class="pk__cur">USD</span> 460</span></div>
             <div class="pk__face">
               <p class="pk__t">Que te entiendan y te escriban.</p>
               <ul class="pk__pills pk__pills--list"><li>Todo lo de Despega</li><li>Textos escritos para vender</li><li>Galería y preguntas frecuentes</li><li>Formulario o reservas por WhatsApp</li><li>2 rondas de cambios</li></ul>
@@ -530,7 +540,7 @@
             <a class="btn btn--primary pk__cta" href="#propuesta" data-plan="Crece">Quiero Crece</a>
           </article>
           <article class="plan pk pk--ultra" data-price="&lt;span&gt;desde USD&lt;/span&gt; 770">
-            <div class="pk__head"><span class="pk__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></span><h3>Ultra Plus</h3><span class="pk__price">Desde USD 770</span></div>
+            <div class="pk__head"><span class="pk__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></span><h3>Ultra Plus</h3><span class="pk__price"><span class="pk__cur">Desde USD</span> 770</span></div>
             <div class="pk__face">
               <p class="pk__t">Que tus clientes te prueben antes de llegar.</p>
               <ul class="pk__pills pk__pills--list"><li>Todo lo de Crece</li><li>Portada con video</li><li>2 o 3 herramientas: recomendador, agenda o simulador</li><li>Diseño único, que nadie más tiene</li><li>3 rondas de cambios</li></ul>
@@ -539,9 +549,11 @@
             <a class="btn pk__cta" href="#propuesta" data-plan="Ultra Plus">Quiero Ultra Plus</a>
           </article>
         </div>
+        <p class="pk-nota">Primero ves tu propuesta gratis. Si te gusta, es un solo pago.</p>
         <div class="mt" id="mantenimiento">
           <div class="mt__head">
             <p><b>Después del primer año: plan Web en línea, USD 120 al año.</b><span>El primer año va incluido en todos los paquetes. Al publicar tu web te envío todo el detalle.</span></p>
+            <p class="mt__sube">¿Empiezas con Despega? Durante el primer año puedes pasar a Crece pagando solo la diferencia.</p>
           </div>
         </div>
       </div>
@@ -555,7 +567,7 @@
         <div class="bio__text">
           <p>Tuve mi propio emprendimiento.</p>
           <p>Aprendí lo difícil que es impulsarlo sin ayuda.</p>
-          <p>Por eso diseño páginas web que te ponen en Google y te traen más clientes.</p>
+          <p>Por eso diseño páginas web para que te encuentren en Google y te escriban.</p>
           <p>Con tu propio estilo, como ninguna otra.</p>
         </div>
       </div>
@@ -572,12 +584,8 @@
             <p><strong>Es mi estudio de diseño de páginas web, en Costa Rica.</strong> Soy Marianela Benemeo y hago webs para emprendedores y negocios pequeños, a distancia y en español. Todas tienen diseño propio, versión para celular, botón a WhatsApp y están preparadas para Google. Antes de pagar, te muestro una propuesta gratis de tu web.</p>
           </details>
           <details>
-            <summary>¿Cuánto cuesta una página web en Costa Rica?</summary>
-            <p><strong>Conmigo, desde USD 235, en un solo pago.</strong> Despega cuesta USD 235; Crece, USD 460, y Ultra Plus, desde USD 770. El primer año de mantenimiento va incluido y desde el segundo año el plan Web en línea cuesta USD 120 al año.</p>
-          </details>
-          <details>
-            <summary>¿Cuánto cuesta crear una página web y qué incluye?</summary>
-            <p><strong>Tres paquetes: Despega, USD 235; Crece, USD 460, y Ultra Plus, desde USD 770.</strong> Despega es una web de una página. Crece, el que te recomiendo, trae textos para vender, preguntas frecuentes, galería y formulario. Ultra Plus tiene portada con video y herramientas como las de mis ejemplos. Todos incluyen diseño propio, versión para celular, botón a WhatsApp y mantenimiento el primer año.</p>
+            <summary>¿Cuánto cuesta y qué incluye?</summary>
+            <p><strong>Tres paquetes, en un solo pago: Despega, USD 235; Crece, USD 460, y Ultra Plus, desde USD 770.</strong> Despega es una web de una página. Crece, el que te recomiendo, trae textos para vender, preguntas frecuentes, galería y formulario. Ultra Plus tiene portada con video y herramientas como las de mis ejemplos. Todos incluyen diseño propio, versión para celular, botón a WhatsApp y mantenimiento el primer año.</p>
           </details>
           <details>
             <summary>¿Cuánto tarda?</summary>
@@ -596,8 +604,16 @@
             <p><strong>No.</strong> Solo me cuentas de tu negocio y me pasas lo que tengas (logo, fotos, enlaces). Del resto me encargo yo.</p>
           </details>
           <details>
+            <summary>¿Y si no tengo logo ni fotos?</summary>
+            <p><strong>Empezamos con lo que tengas.</strong> Si no tienes logo, en Crece y Ultra Plus te preparo 3 propuestas para que elijas; en Despega pongo el nombre de tu negocio con una letra bonita. Y si no tienes fotos, te digo cuáles tomar con tu celular o usamos fotos de referencia mientras tanto.</p>
+          </details>
+          <details>
             <summary>¿El dominio .com está incluido?</summary>
             <p><strong>Sí.</strong> El primer año, tu dirección .com (por ejemplo, tunegocio.com) y tu web en internet van incluidas en el paquete. Desde el segundo año quedan dentro del plan Web en línea, USD 120 al año.</p>
+          </details>
+          <details>
+            <summary>¿La web y el .com son míos?</summary>
+            <p><strong>Sí.</strong> Tu .com es tuyo: el primer año va incluido y, si un día quieres llevártelo, te lo entrego.</p>
           </details>
           <details>
             <summary>¿Quién actualiza la web después?</summary>
@@ -627,6 +643,11 @@
           <p class="eyebrow eyebrow--dark">Propuesta gratis</p>
           <h2 id="h-form">Cuéntame de tu proyecto y te muestro <em>cómo se vería</em>.</h2>
           <p class="section-lead">Son cuatro preguntas. Te respondo por WhatsApp o correo, sin compromiso.</p>
+          <ol class="pasos">
+            <li>Me cuentas de tu negocio.</li>
+            <li>En 3 días hábiles te envío una muestra de tu web.</li>
+            <li>Si te gusta, pagas y la publico. Si no, no pagas nada.</li>
+          </ol>
           <p class="contact__alt">¿Prefieres escribir directo?<br>
             <a data-goatcounter-click="whatsapp" class="btn btn--ghost" href="https://wa.me/50662929038?text=Hola%20Marianela%2C%20quiero%20mi%20propuesta%20gratis" rel="noopener">Escribir por WhatsApp</a></p>
         </div>
@@ -671,7 +692,7 @@
   <footer class="footer v2-footer">
     <div class="wrap footer__in">
       <a class="brand" href="#top"><span class="logo-wrap"><img src="assets/logo-monograma-v2.svg" width="32" height="32" alt=""></span><span>Benemeo <em>Studio</em></span></a>
-      <p class="footer__sign"><span class="u">MARIANELA BENEMEO</span> – COSTA RICA – 2026</p>
+      <p class="footer__sign"><span class="u">MARIANELA BENEMEO</span> – 2026</p>
       <nav class="footer__nav" aria-label="Pie de página">
         <a href="portafolio.html">Portafolio</a>
         <a href="guias.html">Guías</a>
@@ -679,7 +700,6 @@
         <a href="privacidad.html">Privacidad</a>
       </nav>
     </div>
-    <p class="footer__mark" aria-hidden="true">Benemeo <em>Studio</em></p>
   </footer>
 
   <a data-goatcounter-click="whatsapp" class="wa-float" href="https://wa.me/50662929038?text=Hola%2C%20Marianela.%20Quiero%20una%20p%C3%A1gina%20web%20para%20mi%20proyecto.%20%C2%BFC%C3%B3mo%20empezamos%3F" rel="noopener" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.4A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 0 1 0 16.2c-1.4 0-2.7-.4-3.9-1l-.3-.2-3 .8.8-2.9-.2-.3a8.1 8.1 0 0 1 6.6-12.6z"/><path fill="currentColor" d="M16.4 14.1c-.2-.1-1.3-.7-1.5-.7-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-1.2-.6-2.1-1.3-2.9-2.6-.2-.3.2-.3.6-1 .1-.2 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.7.3-.7.7-.9 1.8-.5 2.8.8 1.9 2.1 3.2 4 4 1.3.6 2.2.5 2.9.4.6-.2 1.3-.8 1.5-1.5.1-.3.1-.6 0-.7z"/></svg></a>
@@ -688,8 +708,9 @@
   <script src="js/extras.js" defer></script>
   <script src="js/telefono-vivo.js" defer></script>
   <script src="js/paquetes-tarjetas.js" defer></script>
-  <script src="js/fondo-ia.js" defer></script>
-  <script src="js/v2.js?v=20261213b" defer></script>
+  <script src="js/fondo-v3.js?v=20261215d" defer></script>
+  <script src="js/v2.js?v=20261215a" defer></script>
+  <script src="js/v3-3d.js?v=20261213a" defer></script>
   <!-- Contador de visitas sin cookies (GoatCounter). Cambia "benemeo" si la cuenta usa otro código. -->
   <script data-goatcounter="https://benemeo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
